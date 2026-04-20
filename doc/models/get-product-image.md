@@ -1,0 +1,43 @@
+
+# Get Product Image
+
+*This model accepts additional fields of type array.*
+
+## Structure
+
+`GetProductImage`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `status` | `string` | Required | - | getStatus(): string | setStatus(string status): void |
+| `data` | [`DataGetProductImage`](../../doc/models/data-get-product-image.md) | Required | - | getData(): DataGetProductImage | setData(DataGetProductImage data): void |
+| `additionalProperties` | `array<string, array>` | Optional | - | findAdditionalProperty(string key): array | additionalProperty(string key, array value): void |
+
+## Example (as JSON)
+
+```json
+{
+  "status": "SUCCESS",
+  "data": {
+    "id": 1,
+    "uuid": "0812ebdf-ec1c-4702-921f-69772295247b",
+    "alias": "google-logo",
+    "created_at": "2021-09-13T14:25:41.000000Z",
+    "updated_at": "2021-09-13T14:25:41.000000Z",
+    "path": "https://pbs.twimg.com/profile_images/1216813945408966663/vkVajfRz_400x400.jpg",
+    "is_default": 0,
+    "is_default_email": 0,
+    "exampleAdditionalProperty": {
+      "key1": "val1",
+      "key2": "val2"
+    }
+  },
+  "exampleAdditionalProperty": {
+    "key1": "val1",
+    "key2": "val2"
+  }
+}
+```
+
